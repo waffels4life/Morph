@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="assets/morph-logo.png" alt="Morph Logo" width="220" style="border-radius: 6px">
-</p>
+![Logo](assets/logo-dark.png#gh-dark-mode-only)
+![Logo](assets/logo-light.png#gh-light-mode-only)
 
 <h1 align="center">Morph</h1>
 
